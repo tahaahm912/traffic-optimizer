@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+node_modules/
+data/*.json
+data/*.json.bad-*
+data/*.tmp
+!data/.gitkeep

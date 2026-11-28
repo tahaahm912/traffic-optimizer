@@ -1,0 +1,22 @@
+namespace VehicleQueue.Web;
+
+public record VehicleReq(string? VehicleId, string? Type, int RoadId, string? Lane, int Wait, bool Emergency, string? Where);
+public record ReleaseReq(string? Lane, int Count);
+public record StepsReq(int Steps);
+public record GenerateReq(int RoadId, int Count);
+public record SeedReq(int Seed);
+public record UpdateVehicleReq(string? Type, int? RoadId);
+public record LimitsReq(int? MaxArrivals, int? MaxDepartures, int? StepSeconds, int? QueueCapacity);
+public record TimingReq(int Green, int Yellow);
+public record SignalInfoReq(string? Location, string? Installed, string? Notes);
+public record LightReq(string? Color);
+public record SwitchReq(string? Action, int RoadId);
+public record ControlReq(string? Action);
+public record StateReport(int RoadId, string? State);
+public record ReportReq(StateReport[]? States);
+public record RoadLimitsReq(int Threshold, int LengthMeters);
+public record DensitySettingsReq(int Capacity);
+public record RoadCreateReq(string? Name, int Threshold, int LengthMeters);
+public record RoadUpdateReq(string? Name, int Threshold, int LengthMeters);
+public record IntersectionReq(string? Name, string? Location, string? Notes);
+public record ConnectionReq(int FromIntersectionId, int ToIntersectionId, double DistanceKm, double Weight);
